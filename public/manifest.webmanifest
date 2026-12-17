@@ -1,0 +1,24 @@
+{
+  "name": "Oyun Listem",
+  "short_name": "Oyun Listem",
+  "description": "Kişisel oyun kütüphanem, istek listem ve oynama istatistiklerim.",
+  "lang": "tr",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0E0F12",
+  "theme_color": "#0E0F12",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ne oynasam?", "short_name": "Ne oynasam?", "url": "/?ac=sec", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Oyun ekle", "short_name": "Oyun ekle", "url": "/?ac=ekle", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "İstatistikler", "short_name": "İstatistik", "url": "/?ac=istatistik", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

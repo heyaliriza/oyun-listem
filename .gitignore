@@ -1,0 +1,9 @@
+node_modules/
+.netlify/
+.env
+.env.*
+
+# Kişisel notlar ve tek seferlik kişisel veri düzeltmeleri: depoya girmez
+kisisel/
+
+.DS_Store

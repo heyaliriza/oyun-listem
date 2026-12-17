@@ -1,0 +1,13 @@
+{
+  "name": "oyunlistem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kişisel oyun kütüphanesi — Netlify Functions + Netlify Blobs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}
